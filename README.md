@@ -272,7 +272,7 @@ try {
 }
 ```
 
-## Licensee
+## License
 
 MIT
 
